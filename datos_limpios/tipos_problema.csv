@@ -3,16 +3,18 @@
 1,Consultar Nota Informativa: https://www.aemps.gob.es/informa/la-aemps-en-colaboracion-con-las-sociedades-medicas-implicadas-en-el-tratamiento-de-la-diabetes-emite-recomendaciones-de-uso-de-las-insulinas-de-accion-rapida/,1
 1,Consultar Nota Informativa: https://www.aemps.gob.es/informa/la-aemps-informa-de-un-retraso-en-el-restablecimiento-de-tranxilium-20-mg-polvo-y-disolvente-para-solucion-inyectable/,1
 2,Suministro sólo a hospitales.,1
-3,El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.,62
+3,El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.,63
 3,El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. Está disponible Nexviadyme y Pombility+Opfolda,1
 3,"El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. Hay disponible BICARBONATO SODICO 1M SOLUCION INYECTABLE, ampollas de 10 ml, como medicamento extranjero.",1
 3,"El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. Se puede solicitar como medicamento extranjero. Por favor, contactar con medicamentos en situaciones especiales para conocer las posibilidades de acceso al medicamento extranjero.",1
 4,Desabastecimiento temporal.,6
 4,Desabastecimiento temporal. Se está gestionando la importación de medicamento extranjero.,1
-5,Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.,611
+5,Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.,621
 5,Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Retirada de lotes del mercado R_03/2026. Puede consultar toda la información en el siguiente enlace: https://www.aemps.gob.es/informa/palmeux-suspension-inyectable-de-liberacion-prolongada-en-jeringa-precargada-efg-varias-presentaciones/,4
 5,Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Además la Agencia ha autorizado la comercialización excepcional de unidades acondicionadas en un idioma distinto al castellano,3
 5,"Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Además, se puede solicitar como medicamento extranjero.",2
+5,"Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Consultar Nota informativa:
+https://www.aemps.gob.es/informa/la-aemps-adecua-los-formatos-de-antibioticos-para-alinearlos-con-las-pautas-clinicas-habituales-y-evitar-su-uso-inapropiado/",2
 5,Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Está disponible Atomoxetina Cinfa 80 mg,2
 5,Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Además se ha autorizado la comercialización excepcional de unidades acondicionadas en un idioma distinto al castellano,1
 5,"Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Además, la AEMPS ha autorizado unidades por comercialización excepcional con caducidad inferior a 6 meses.",1
@@ -32,10 +34,10 @@ Además hay unidades extranjeras disponibles para aquellas personas que no lo en
 5,"Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Tambien hay unidades disponibles a través del Servicio de medicamentos en situaciones especiales
 https://www.aemps.gob.es/medicamentos-de-uso-humano/acceso-a-medicamentos-en-situaciones-especiales/",1
 5,Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. También hay unidades disponibles como medicamento extranjero.,1
-6,Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración.,62
+6,Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración.,64
 6,Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. Las unidades disponibles están comprometidas para cubrir la campaña de vacunación en los centros adjudicatarios.,3
 6,Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. Está disponible la presentación de 1 vial.,1
-7,Se puede solicitar como medicamento extranjero.,33
+7,Se puede solicitar como medicamento extranjero.,34
 7,"Se puede solicitar como medicamento extranjero. a través de la aplicación de Medicamentos en Situaciones Especiales. | Se hará una distribución selectiva, debido al limitado número de unidades recibidas.",1
 9,El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas.,39
 9,El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. Hay unidades extranjeras disponibles a través del Servicio de medicamentos en situaciones especiales para aquellos pacientes que no lo encuentren en las oficinas de farmacia,5
@@ -45,7 +47,7 @@ https://www.aemps.gob.es/medicamentos-de-uso-humano/acceso-a-medicamentos-en-sit
 10,La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano.,17
 10,La AEMPS ha autorizado unidades por comercialización excepcional. en un idioma distinto al castellano.,9
 10,La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano,7
-10,La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano para concursos adjudicados.,5
+10,La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano para concursos adjudicados.,6
 10,La AEMPS ha autorizado unidades por comercialización excepcional.,3
 10,La AEMPS ha autorizado unidades por comercialización excepcional. Acondicionadas en un idioma distinto al castellano.,2
 10,La AEMPS ha autorizado unidades por comercialización excepcional. Unidades acondicionadas en un idioma distinto al castellano.,2
@@ -58,6 +60,6 @@ https://www.aemps.gob.es/medicamentos-de-uso-humano/acceso-a-medicamentos-en-sit
 10,La AEMPS ha autorizado unidades por comercialización excepcional. con caducidad inferior a 6 meses,1
 10,La AEMPS ha autorizado unidades por comercialización excepcional. en un idioma distinto a castellano.,1
 10,La AEMPS ha autorizado unidades por comercialización excepcional. en un idioma distinto al castellano,1
-11,Existen tratamientos alternativos no sujetos a prescripción.,9
+11,Existen tratamientos alternativos no sujetos a prescripción.,10
 12,El Titular de Autorización de Comercialización está realizando una distribución controlada a hospitales,6
 12,El Titular de Autorización de Comercialización está realizando una distribución controlada a hospitales Adicionalmente hay unidades extranjeras disponibles,1
